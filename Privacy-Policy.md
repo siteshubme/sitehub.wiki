@@ -145,3 +145,4 @@ We may update Our Privacy Policy from time to time. We will notify You of any ch
 If you have any questions about this Privacy Policy, You can contact us:
 - By email: [siteshub@proton.me](mailto:siteshub@proton.me)
 - By visiting this page on our website: [http://sitehub.top](http://sitehub.top)
+- By Discord: [Discord](https://discord.gg/HFTEefgSyC)
